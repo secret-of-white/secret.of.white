@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>معرض لوحاتي</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f8f8f8; margin:0; padding:0; }
+    header { background:#333; color:#fff; padding:20px 0; }
+    h1 { margin:0; font-size:2em; }
+    nav a { color:#fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:15px; padding:20px; }
+    .gallery img { width:100%; border-radius:12px; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+    footer { background:#333; color:#fff; padding:10px 0; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مرحبًا بكم في معرض لوحاتي</h1>
+    <nav>
+      <a href="#gallery">المعرض</a>
+      <a href="#about">من أنا</a>
+      <a href="#contact">تواصل معي</a>
+    </nav>
+  </header>
+
+  <section id="gallery" class="gallery">
+    <img src="https://via.placeholder.com/400x300" alt="لوحة 1">
+    <img src="https://via.placeholder.com/400x300" alt="لوحة 2">
+    <img src="https://via.placeholder.com/400x300" alt="لوحة 3">
+  </section>
+
+  <section id="about" style="padding:20px;">
+    <h2>من أنا</h2>
+    <p>أنا فنانة مهتمة بالألوان المائية والزيتية، أحب أن أشارك أعمالي مع العالم.</p>
+  </section>
+
+  <section id="contact" style="padding:20px;">
+    <h2>تواصل معي</h2>
+    <p>يمكنك مراسلتي على البريد الإلكتروني: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 معرض لوحاتي
+  </footer>
+</body>
+</html>
